@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+function calculaPontos(vitorias,
+empates) {
+return (vitorias * 3) + empates;
+}
+function pulaLinha() {
+    document.write("<br>");
+}
+function mostra(frase) {
+    document.write(frase);
+    pulaLinha();
+}
+var vitorias= parseInt(
+prompt("Quantos jogos o CDC venceu?"));
+var empates= parseInt(
+prompt("Quantos jogos o CDC empatou?"));
+var pontos= (vitorias * 3) + empates;
+mostra("O meu time fez: " + pontos + " pontos. ");
+var derrotas = parseInt(prompt("Quantos jogos o CDC perdeu?"));
+
+var adversariowin= parseInt(prompt("Quantos jogos o livros velhos venceram?"));
+var empateadversarios= parseInt(prompt("Quantos jogos livros velhos empatou?"));
+var derrotas= parseInt(prompt("Quantos jogos o livros velhos perdeu?"));
+var ptsrivais = (vitoriasRival * 3)  + empates;
+
+if(pontos > ptsrivais) {
+    mostra("Nosso time esta MELHOR que livros velhos");
+}
+if(pontos < ptsrivais) {
+    mostra("Noso time esta PIOR quelivros velhos");
+}
+if(pobtos == ptsrivais) {
+    mostra("Nosso time esta EMPATADO com livros velhos");
+}
+
+    </script>
+</body>
+</html>
